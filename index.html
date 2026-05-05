@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pokédex — Buscador</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="estilos.css"/>
+</head>
+<body>
+
+  <header>
+    <div class="logo-wrap">
+      <div class="pokeball-icon"></div>
+      <h1>Pokédex</h1>
+      <div class="pokeball-icon"></div>
+    </div>
+    <p>Buscador de Pokémon del multiverso</p>
+  </header>
+
+  <div class="search-wrapper">
+    <form id="formulario">
+      <input type="text" id="nombre" placeholder="Ej: pikachu, charizard, #25…" autocomplete="off"/>
+      <button type="submit">🔍 Buscar</button>
+    </form>
+  </div>
+
+  <div class="filtros-wrapper">
+    <p class="filtros-label">Filtrar por tipo:</p>
+    <div id="tipos-grid"></div>
+  </div>
+
+  <p id="estado"></p>
+  <div id="resultados"></div>
+  <div id="paginacion"></div>
+
+  <div id="modal-overlay" class="modal-overlay oculto">
+    <div class="modal" id="modal">
+      <button class="modal-cerrar" id="modal-cerrar">✕</button>
+      <div id="modal-contenido"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
